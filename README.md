@@ -62,7 +62,7 @@ Para rodar localmente:
 ```bash
 git clone https://github.com/matheuscassiano07/noir-fraud-risk-intelligence.git
 cd noir-fraud-risk-intelligence
-pip install pandas numpy scikit-learn networkx python-louvain matplotlib seaborn plotly jupyter
+pip install -r requirements.txt
 jupyter notebook noir_fraud_risk_intelligence.ipynb
 ```
 
